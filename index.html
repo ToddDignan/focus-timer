@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Focus Timer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🎯 Focus Timer</h1>
+      <div class="streak" id="streak">🔥 0 sessions today</div>
+    </header>
+
+    <div class="mode-switch">
+      <button class="mode-btn active" data-mode="focus" data-minutes="25">Focus 25</button>
+      <button class="mode-btn" data-mode="short" data-minutes="5">Short Break 5</button>
+      <button class="mode-btn" data-mode="long" data-minutes="15">Long Break 15</button>
+    </div>
+
+    <div class="timer-ring">
+      <svg viewBox="0 0 200 200">
+        <circle class="ring-bg" cx="100" cy="100" r="90"></circle>
+        <circle class="ring-progress" id="ringProgress" cx="100" cy="100" r="90"></circle>
+      </svg>
+      <div class="timer-display" id="timerDisplay">25:00</div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn" class="primary-btn">Start</button>
+      <button id="resetBtn" class="secondary-btn">Reset</button>
+    </div>
+
+    <section class="tasks">
+      <h2>What are you focusing on?</h2>
+      <form id="taskForm">
+        <input type="text" id="taskInput" placeholder="Add a task..." autocomplete="off">
+        <button type="submit">Add</button>
+      </form>
+      <ul id="taskList"></ul>
+    </section>
+  </div>
+
+  <div class="celebration" id="celebration">
+    <div class="celebration-card">
+      <div class="celebration-emoji">✨</div>
+      <div class="celebration-text">Session complete!</div>
+      <button id="celebrationClose">Nice</button>
+    </div>
+  </div>
+
+  <audio id="dingSound" preload="auto">
+    <source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=" type="audio/wav">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
