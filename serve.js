@@ -2,7 +2,7 @@ var http = require('http');
 var fs = require('fs');
 var path = require('path');
 
-var root = '/Users/todddignan/Documents/Claude Code/focus-timer';
+var root = __dirname;
 var port = 8743;
 
 var mimeTypes = {
