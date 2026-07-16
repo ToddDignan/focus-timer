@@ -1,0 +1,30 @@
+{
+  "name": "focus-timer",
+  "version": "1.0.0",
+  "description": "A small Pomodoro-style focus timer desktop app",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.todddignan.focustimer",
+    "productName": "Focus Timer",
+    "files": [
+      "index.html",
+      "style.css",
+      "script.js",
+      "electron/**/*"
+    ],
+    "mac": {
+      "target": "dir",
+      "category": "public.app-category.productivity"
+    }
+  }
+}
