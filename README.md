@@ -22,6 +22,23 @@ Then open http://localhost:8743 in your browser.
 
 You can also just open `index.html` directly in a browser, though some features (like relative asset loading) work best when served over HTTP.
 
+## Desktop app
+
+The app can also run as a standalone desktop app via Electron:
+
+```bash
+npm install
+npm start
+```
+
+To build a standalone `.app` you can install in `/Applications`:
+
+```bash
+npm run dist
+```
+
+The packaged app is written to `dist/mac-arm64/Focus Timer.app` (macOS). It's unsigned, so it's meant for local personal use rather than distribution.
+
 ## Project structure
 
 | File | Purpose |
@@ -30,3 +47,4 @@ You can also just open `index.html` directly in a browser, though some features 
 | `style.css` | Styling |
 | `script.js` | Timer logic, streak tracking, and task list |
 | `serve.js` | Minimal static file server for local development |
+| `electron/main.js` | Electron entry point for the desktop app |
